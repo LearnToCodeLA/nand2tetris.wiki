@@ -1,5 +1,3 @@
-# Test HDL files remotely
-
 * Develop on a chromebook or obscure OS?
 * Want to test hdl files like a 1337 hacker?
 * Don't want to install java locally?
