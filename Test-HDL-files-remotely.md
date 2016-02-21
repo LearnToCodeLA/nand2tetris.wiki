@@ -10,7 +10,7 @@
 [cloud9](http://c9.io) is a cloud development platform, and since it has java pre-configured, it's easy to run the nand2tetris software. 
 
 ###About cloud9
-The first environment is private, but subsequent environments be open to the public unless you pay for a premium account. Try not to keep any personal data or private keys on there, just to be safe.
+The first environment is private, but subsequent environments are open to the public unless you pay for a premium account. Try not to keep any personal data or private keys on there, just to be safe.
 
 Other similar providers like [Koding](https://koding.com/) may work too, YMMV.
 
