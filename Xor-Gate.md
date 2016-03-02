@@ -1,12 +1,12 @@
 The following will show you how to go about solving the Exclusive Or (aka Xor) Gate using a Canonical strategy. 
 
 ## Canonical Representation
-#### Mux (Multiplexor) Truth Table
-    a  b sel | out
-    0  0  0  | 0
-    0  1  0  | 1 *
-    1  0  0  | 1 *
-    1  1  0  | 0 
+#### Xor (Exclusive Or) Truth Table
+    a  b  | out
+    0  0  |  0
+    0  1  |  1 *
+    1  0  |  1 *
+    1  1  |  0 
 
 #### Truth Table to Canonical Representation
 From the Xor truth table above we see that there are two instances where the output is equal to 1:
