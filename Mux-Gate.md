@@ -1,4 +1,5 @@
 ## Canonical Representation
+### Truth Table
     a  b sel | out
     0  0  0  | 0
     0  1  0  | 0
@@ -9,6 +10,7 @@
     1  0  1  | 0
     1  1  1  | 1 *
 
+#### Truth Table to Canonical Representation
 From the Multiplex (Mux) truth table above we see that there are four instances when the output is equal to 1:
 
     a  b  sel
@@ -21,6 +23,7 @@ We can then start setting up the canonical representation of these:
 
     100 OR 110 OR 011 OR 111
 
+#### Simplification
 Which then gets translated into the following:
 ("s" for "sel", single quote in front of a letter to denote NOT, and + to denote OR ):
 
@@ -36,8 +39,17 @@ We can then group them together and start to simplify them:
     ( a's ) + ( bs )               // a's(1) = a's, same idea for bs.
     a's + bs                       // a and not s OR b and s
     And(a,Not(s)) + And(b,s)
+    Or( And(a,Not(s)) , And(b,s) ) // Final simplification
 
-HDL code from above:
+### HDL code
+From the last (Final Simplification) we see that we'll need:
+
+    Not(s) = nots
+    And(a,nots) = and1
+    And(b,s) = and1
+    Or(and1,and2) = out
+
+So we can construct it as follow:
 
     CHIP Mux {
     IN a, b, sel;
