@@ -44,6 +44,7 @@ We can then group them together and start to simplify them:
     ( a's(1) ) + ( bs(1) )         // 'b+b = 1 as does 'a+a = 1
     ( a's ) + ( bs )               // a's(1) = a's, same idea for bs.
     a's + bs                       // a and not s OR b and s
+    aNot(s) + bs
     And(a,Not(s)) + And(b,s)
     Or( And(a,Not(s)) , And(b,s) ) // Final simplification
 
