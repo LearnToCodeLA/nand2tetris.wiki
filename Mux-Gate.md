@@ -53,7 +53,7 @@ From the last line in the last section (Final Simplification) we see that we'll 
 
     Not(s) = nots
     And(a,nots) = and1
-    And(b,s) = and1
+    And(b,s) = and2
     Or(and1,and2) = out
 
 So we can construct it as follow:
