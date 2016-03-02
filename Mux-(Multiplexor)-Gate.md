@@ -23,20 +23,19 @@ We can then start setting up the canonical representation of these:
 
     100 OR 110 OR 011 OR 111
 
-#### Simplification
 Which then gets translated into the following:
 
-* a for a
-* b for b
-* s for sel
+    a'b's OR ab's OR 'abs OR abs   // 100 becomes a'b's, 110 becomes ab's, etc.
+    a'b's + ab's + 'abs + abs      // replace OR with a plus sign
+
+* a for a, b for b, s for sel
 * ' (single quote) in front of a letter to denote NOT
 * \+ to denote OR
 
-    a'b's OR ab's OR 'abs OR abs
-    a'b's + ab's + 'abs + abs
-
+#### Simplification
 We can then group them together and start to simplify them:
 
+    a'b's + ab's + 'abs + abs
     ( a'b's + ab's ) + ( 'abs + abs )
     ( a's('b+b) ) + ( 'abs + abs ) // Left side has a's in common, we bring those out
     ( a's('b+b) ) + ( bs('a+a) )   // Right side has bs (lol) in common, we can bring those out
