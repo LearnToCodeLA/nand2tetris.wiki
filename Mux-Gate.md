@@ -26,11 +26,11 @@ We can then start setting up the canonical representation of these:
 #### Simplification
 Which then gets translated into the following:
 
-*a for a
-*b for b
-*"s" for "sel"
-*single quote in front of a letter to denote NOT
-*+ to denote OR
+* a for a
+* b for b
+* "s" for "sel"
+* single quote in front of a letter to denote NOT
+* + to denote OR
 
     a'b's OR ab's OR 'abs OR abs
     a'b's + ab's + 'abs + abs
@@ -67,6 +67,6 @@ So we can construct it as follow:
 	Or(a=and1,b=and2,out=out);
     }
 
-References:
+#### References
 
 *http://nand2tetris-questions-and-answers-forum.32033.n3.nabble.com/Mux-Proof-tp3442194p4026028.html (Jan 07, 2013; 10:15pm)
