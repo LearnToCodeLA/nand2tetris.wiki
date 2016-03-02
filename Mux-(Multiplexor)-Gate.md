@@ -1,5 +1,5 @@
 ## Canonical Representation
-#### Mux Truth Table
+#### Mux (Multiplexor) Truth Table
     a  b sel | out
     0  0  0  | 0
     0  1  0  | 0
@@ -11,7 +11,7 @@
     1  1  1  | 1 *
 
 #### Truth Table to Canonical Representation
-From the Multiplex (Mux) truth table above we see that there are four instances when the output is equal to 1:
+From the Mux truth table above we see that there are four instances when the output is equal to 1:
 
     a  b  sel
     1  0  0
@@ -30,7 +30,7 @@ Which then gets translated into the following:
 * b for b
 * "s" for "sel"
 * single quote in front of a letter to denote NOT
-* + to denote OR
+* `+ to denote OR
 
     a'b's OR ab's OR 'abs OR abs
     a'b's + ab's + 'abs + abs
