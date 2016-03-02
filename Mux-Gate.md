@@ -63,7 +63,7 @@ So we can construct it as follow:
     OUT out;
 
     PARTS:
-    Not(in=sel,out=nots);
+        Not(in=sel,out=nots);
         And(a=a,b=nots,out=and1);
         And(a=b,b=sel,out=and2);
         Or(a=and1,b=and2,out=out);
