@@ -13,7 +13,7 @@ The following will show you how to go about solving the Multiplexor (aka Mux) Ga
     1  1  1  | 1 *
 
 #### Truth Table to Canonical Representation
-From the Mux truth table above we see that there are four instances when the output is equal to 1:
+From the Mux truth table above we see that there are four instances where the output is equal to 1:
 
     a  b  sel
     1  0  0
