@@ -1,6 +1,14 @@
+## Nand Inverse
+One way to solve this the And gate is to use the given Nand chip. Nand means Not And. So what if we simply removed the Not by double negation? We could say:
+
+    Not( Not(And(a,b)) )
+    Not( Nand(a,b) )      // Final simplification
+
+So we would need one Not gate and 1 Nand gate. You can see the rest of the solution in the **[[HDL Code|#hdl-code]]** section of this page.
+    
+## Canonical Representation
 The following will show you how to go about solving the And Gate using a Canonical strategy. 
 
-## Canonical Representation
 #### And Truth Table
     a  b  | out
     0  0  |  0
