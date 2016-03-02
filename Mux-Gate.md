@@ -1,0 +1,49 @@
+# Canonical Representation
+    a  b sel | out
+    0  0  0  | 0
+    0  1  0  | 0
+    1  0  0  | 1 *
+    1  1  0  | 1 *
+    0  0  1  | 0
+    0  1  1  | 1 *
+    1  0  1  | 0
+    1  1  1  | 1 *
+
+From the Multiplex (Mux) truth table above we see that there are four instances when the output is equal to 1:
+    a  b  sel
+    1  0  0
+    1  1  0 
+    0  1  1
+    1  1  1
+
+We can then start setting up the canonical representation of these:
+    100 OR 110 OR 011 OR 111
+
+Which then gets translated into the following:
+("s" for "sel", single quote in front of a letter to denote NOT, and + to denote OR ):
+    a'b's OR ab's OR 'abs OR abs
+    a'b's + ab's + 'abs + abs
+
+We can then group them together and start to simplify them:
+    ( a'b's + ab's ) + ( 'abs + abs )
+    ( a's('b+b) ) + ( 'abs + abs ) // Left side has a's in common, we bring those out
+    ( a's('b+b) ) + ( bs('a+a) )   // Right side has bs (lol) in common, we can bring those out
+    ( a's(1) ) + ( bs(1) )         // 'b+b = 1 as does 'a+a = 1
+    ( a's ) + ( bs )               // a's(1) = a's, same idea for bs.
+    a's + bs                       // a and not s OR b and s
+    And(a,Not(s)) + And(b,s)
+
+HDL code from above:
+    CHIP Mux {
+    IN a, b, sel;
+    OUT out;
+
+    PARTS:
+    Not(in=sel,out=nots);
+	And(a=a,b=nots,out=and1);
+	And(a=b,b=sel,out=and2);
+	Or(a=and1,b=and2,out=out);
+    }
+
+References:
+*http://nand2tetris-questions-and-answers-forum.32033.n3.nabble.com/Mux-Proof-tp3442194p4026028.html (Jan 07, 2013; 10:15pm)
