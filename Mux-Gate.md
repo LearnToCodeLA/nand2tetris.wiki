@@ -1,5 +1,5 @@
 ## Canonical Representation
-### Truth Table
+#### Mux Truth Table
     a  b sel | out
     0  0  0  | 0
     0  1  0  | 0
