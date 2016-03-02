@@ -1,5 +1,4 @@
-# Multiplexor (aka Mux) Gate
-The following will show you how to go about solving the Mux gate using a Canonical strategy. 
+The following will show you how to go about solving the Multiplexor (aka Mux) Gate using a Canonical strategy. 
 
 ## Canonical Representation
 #### Mux (Multiplexor) Truth Table
