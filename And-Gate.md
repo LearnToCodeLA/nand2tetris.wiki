@@ -1,7 +1,7 @@
 ## Nand Inverse
 One way to solve this the And gate is to use the given Nand chip. Nand means Not And. So what if we simply removed the Not by double negation? We could say:
 
-    Nand(a,b)             // Nand (Essentially: Not(And(a,b)) )
+    Nand(a,b)             // Nand - essentially: Not( And(a,b) )
     Not( Nand(a,b) )      // Double Negation, Final simplification
 
 So we would need one Not gate and 1 Nand gate. You can see the rest of the solution in the **[HDL Code](#hdl-code)** section of this page.
