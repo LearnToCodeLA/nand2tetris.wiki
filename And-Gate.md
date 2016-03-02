@@ -30,7 +30,8 @@ Which then gets translated into the following:
 We can then group them together and start to simplify them:
 
     ab
-    Not(Not(a)) + Not(Not(b))  // Double Negation
+    '('a'b)                    // Double Negation
+    Not(Not(a)) + Not(Not(b))  // Double Negation Alternative
     Not( Not(a) + Not(b) )     // Distributive Property
     Not( Nand(a,b) )           // Convert to Nand, Final simplification
 
