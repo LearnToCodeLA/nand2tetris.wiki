@@ -4,7 +4,7 @@ Welcome to the nand2tetris wiki!
 * Not
 * And
 * Or
-* Xor
+* [[Xor (Exclusive Or)|Xor-Gate]]
 * [[Mux (Multiplexor)|Mux-Gate]]
 
 ## Helpful Resources
