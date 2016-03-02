@@ -47,7 +47,7 @@ We can then group them together and start to simplify them:
     Or( And(a,Not(s)) , And(b,s) ) // Final simplification
 
 ### HDL code
-From the last (Final Simplification) we see that we'll need:
+From the last line in the last section (Final Simplification) we see that we'll need:
 
     Not(s) = nots
     And(a,nots) = and1
@@ -69,4 +69,4 @@ So we can construct it as follow:
 
 #### References
 
-*http://nand2tetris-questions-and-answers-forum.32033.n3.nabble.com/Mux-Proof-tp3442194p4026028.html (Jan 07, 2013; 10:15pm)
+* http://nand2tetris-questions-and-answers-forum.32033.n3.nabble.com/Mux-Proof-tp3442194p4026028.html (Jan 07, 2013; 10:15pm)
