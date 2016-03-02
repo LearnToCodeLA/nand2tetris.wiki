@@ -2,7 +2,7 @@ Welcome to the nand2tetris wiki!
 
 ## Gate Breakdowns
 * Not
-* And
+* [[And|And-Gate]]
 * Or
 * [[Xor (Exclusive Or)|Xor-Gate]]
 * [[Mux (Multiplexor)|Mux-Gate]]
