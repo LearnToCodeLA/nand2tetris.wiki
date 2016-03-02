@@ -28,9 +28,9 @@ Which then gets translated into the following:
 
 * a for a
 * b for b
-* "s" for "sel"
+* s for sel
 * single quote in front of a letter to denote NOT
-* `+ to denote OR
+* '+ to denote OR
 
     a'b's OR ab's OR 'abs OR abs
     a'b's + ab's + 'abs + abs
