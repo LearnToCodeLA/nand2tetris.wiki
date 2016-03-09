@@ -15,7 +15,12 @@ If you look at the **in** and **sel** and focus on output **b**, you'll notice t
 ### Determining A
 A good reference to determining A would be to look at Chapter 1's Lecture Slide #3. You'll see that **x And Not y**'s truth table looks like what we're trying to get for **a**. So we can say:
 
-    in AND NOT(sel) = a     //Final Simplification
+    in AND NOT(sel) = a
+
+Which breaks down to:
+
+    Not(sel) = nsel     //Final Simplification
+    And(in,nsel) = a    //Final Simplification
 
 ### HDL code
 From the last line in the last section (Final Simplification) we see that we'll need:
