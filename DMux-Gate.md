@@ -1,4 +1,4 @@
-## By Observation
+## Truth Table Observation
 Let's look at the DMux Truth Table:
 
     in sel | a   b
